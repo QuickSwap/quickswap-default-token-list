@@ -64,7 +64,8 @@ jobs:
       - name: Setup Node.js 24
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
         with:
-          node-version: '24.24.0'
+          node-version: '24'
+          check-latest: true
           cache: 'npm'
 
       - name: Verify package integrity
@@ -99,7 +100,8 @@ jobs:
       - name: Setup Node.js 24
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
         with:
-          node-version: '24.24.0'
+          node-version: '24'
+          check-latest: true
           cache: 'npm'
 
       - name: Install dependencies
@@ -155,7 +157,8 @@ jobs:
       - name: Setup Node.js 24
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
         with:
-          node-version: '24.24.0'
+          node-version: '24'
+          check-latest: true
           cache: 'npm'
 
       - name: Configure Git
@@ -361,7 +364,8 @@ jobs:
         # No manual `npm install -g npm@...` step is needed.
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
         with:
-          node-version: '24.24.0'
+          node-version: '24'
+          check-latest: true
           registry-url: 'https://registry.npmjs.org/'
 
       - name: Verify npm version supports provenance
@@ -521,7 +525,8 @@ jobs:
       - name: Setup Node.js 24
         uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
         with:
-          node-version: '24.24.0'
+          node-version: '24'
+          check-latest: true
 
       - name: Upgrade npm to a pinned version with --include-attestations support
         # `--include-attestations` requires npm >= 11.12.0 (adds the
