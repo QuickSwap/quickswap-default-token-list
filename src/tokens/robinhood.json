@@ -32,14 +32,6 @@
     "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/PENDLE.webp"
   },
   {
-    "name": "ChainLink Token",
-    "address": "0x492641F648a4986844848E0beFE66D14817bCE34",
-    "symbol": "LINK",
-    "decimals": 18,
-    "chainId": 4663,
-    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/LINK.webp"
-  },
-  {
     "name": "Pons",
     "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
     "symbol": "PONS",
