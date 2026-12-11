@@ -60,7 +60,7 @@ jobs:
             });
 
             // Load prefix list from the BASE ref (single source of truth
-            // shared with pr-policy.yml).
+            // for token data paths).
             const baseSha = pr.base?.sha;
             if (!baseSha) {
               core.setFailed('PR has no base SHA; cannot load token-paths.json');
@@ -92,9 +92,9 @@ jobs:
               return;
             }
 
-            // Mirrors the classification in pr-policy.yml; the two MUST stay
-            // identical. INTRODUCES is the set of file statuses that mean the
-            // entry is new to the tree.
+            // Classify the PR against the configured token paths and
+            // maintenance surface. INTRODUCES is the set of file statuses that
+            // mean the entry is new to the tree.
             const INTRODUCES = ['added', 'renamed', 'copied'];
             const basename = (p) => p.slice(p.lastIndexOf('/') + 1);
             const isMaintenance = (name) =>
