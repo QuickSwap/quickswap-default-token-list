@@ -46,5 +46,253 @@
     "decimals": 18,
     "chainId": 4663,
     "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/PONS.webp"
+  },
+  {
+    "name": "Wrapped BTC",
+    "address": "0x6bac06600D220Ac5Ac281AD1f504D2Cf0F90F6e6",
+    "symbol": "WBTC",
+    "decimals": 8,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/WBTC.webp"
+  },
+  {
+    "name": "NVIDIA",
+    "address": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
+    "symbol": "NVDA",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/NVDA.webp"
+  },
+  {
+    "name": "Meta Platforms",
+    "address": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
+    "symbol": "META",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/META.webp"
+  },
+  {
+    "name": "Alphabet Class A",
+    "address": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
+    "symbol": "GOOGL",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/GOOGL.webp"
+  },
+  {
+    "name": "Apple",
+    "address": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9",
+    "symbol": "AAPL",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/AAPL.webp"
+  },
+  {
+    "name": "Amazon",
+    "address": "0x12f190a9F9d7D37a250758b26824B97CE941bF54",
+    "symbol": "AMZN",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/AMZN.webp"
+  },
+  {
+    "name": "AMD",
+    "address": "0x86923f96303D656E4aa86D9d42D1e57ad2023fdC",
+    "symbol": "AMD",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/AMD.webp"
+  },
+  {
+    "name": "Intel",
+    "address": "0xc72b96e0E48ecd4DC75E1e45396e26300BC39681",
+    "symbol": "INTC",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/INTC.webp"
+  },
+  {
+    "name": "Taiwan Semiconductor Manufacturing",
+    "address": "0x58FfE4a942d3885bAa22D7520691F611EF09e7AA",
+    "symbol": "TSM",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/TSM.webp"
+  },
+  {
+    "name": "Microsoft",
+    "address": "0xe93237C50D904957Cf27E7B1133b510C669c2e74",
+    "symbol": "MSFT",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/MSFT.webp"
+  },
+  {
+    "name": "Broadcom",
+    "address": "0x156E175DD063a8cE274C50654eF40e0032b3fbcF",
+    "symbol": "AVGO",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/AVGO.webp"
+  },
+  {
+    "name": "Costco",
+    "address": "0x4EA005168D7F09a7A0Ba9D1DEf21a479950E44C2",
+    "symbol": "COST",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/COST.webp"
+  },
+  {
+    "name": "Eli Lilly",
+    "address": "0x8005d266423c7ea827372c9c864491e5786600ea",
+    "symbol": "LLY",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/LLY.webp"
+  },
+  {
+    "name": "Space Exploration Technologies Corp.",
+    "address": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+    "symbol": "SPCX",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/SPCX.webp"
+  },
+  {
+    "name": "Anthropic PBC",
+    "address": "0xbbB6c29bCc3a1028A2B54310DF73F4F7A3bcB373",
+    "symbol": "ANT",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/ANT.webp"
+  },
+  {
+    "name": "Circle Internet Group",
+    "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+    "symbol": "CRCL",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/CRCL.webp"
+  },
+  {
+    "name": "Micron Technology",
+    "address": "0xfF080c8ce2E5feadaCa0Da81314Ae59D232d4afD",
+    "symbol": "MU",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/MU.webp"
+  },
+  {
+    "name": "Strategy Inc.",
+    "address": "0xec262a75e413fAfD0dF80480274532C79D42da09",
+    "symbol": "MSTR",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/MSTR.webp"
+  },
+  {
+    "name": "Tesla",
+    "address": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+    "symbol": "TSLA",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/TSLA.webp"
+  },
+  {
+    "name": "Coinbase",
+    "address": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
+    "symbol": "COIN",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/COIN.webp"
+  },
+  {
+    "name": "Hims & Hers Health",
+    "address": "0xCceE82fE024c36fA15E1005edE3E9e4787e23D09",
+    "symbol": "HIMS",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/HIMS.webp"
+  },
+  {
+    "name": "Palantir Technologies",
+    "address": "0x894E1EC2D74FFE5AEF8Dc8A9e84686acCB964F2A",
+    "symbol": "PLTR",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/PLTR.webp"
+  },
+  {
+    "name": "Reddit",
+    "address": "0x05b37Fb53A299a1b874A619e1c4C404D52C36F4C",
+    "symbol": "RDDT",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/RDDT.webp"
+  },
+  {
+    "name": "AMC Entertainment",
+    "address": "0x05a3d1Cd21d0C88145E82600E62e7E496e0F222B",
+    "symbol": "AMC",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/AMC.webp"
+  },
+  {
+    "name": "Moderna",
+    "address": "0x43B07D15cE533bEc5476d70C22a78a1B2B662155",
+    "symbol": "MRNA",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/MRNA.webp"
+  },
+  {
+    "name": "GameStop",
+    "address": "0x1b0E319c6A659F002271B69dB8A7df2F911c153E",
+    "symbol": "GME",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/GME.webp"
+  },
+  {
+    "name": "Sandisk Corporation",
+    "address": "0xB90A19fF0Af67f7779afF50A882A9CfF42446400",
+    "symbol": "SNDK",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/SNDK.webp"
+  },
+  {
+    "name": "Take-Two Interactive Software",
+    "address": "0x5e81213613b6B86EaB4c6c50d718d34359459786",
+    "symbol": "TTWO",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/TTWO.webp"
+  },
+  {
+    "name": "BitMine Immersion Technologies",
+    "address": "0x9a7842EDed60b0FE1e03eEc342C82A397c821eD0",
+    "symbol": "BMNR",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/BMNR.webp"
+  },
+  {
+    "name": "Dell",
+    "address": "0x941AE714EC6D8130c7B75d67160Ca08f1e7d11Dd",
+    "symbol": "DELL",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/DELL.webp"
+  },
+  {
+    "name": "Bloom Energy",
+    "address": "0x822CC93fFD030293E9842c30BBD678F530701867",
+    "symbol": "BE",
+    "decimals": 18,
+    "chainId": 4663,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/BE.webp"
   }
 ]
