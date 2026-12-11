@@ -1,5 +1,5 @@
 {
-  "_comment": "Shared configuration consumed identically by .github/workflows/pr-policy.yml and .github/workflows/tests.yaml. Both workflows MUST interpret this file the same way; the literal values MUST live here and only here. 'prefixes' are the paths that hold token data and logos — note that 'assets/' matches every path under assets/, so keep that directory exclusive to token logos, or narrow the prefix (e.g., 'assets/tokens/') if non-token assets are added. 'maintenancePrefixes' and 'maintenanceFiles' describe the repository-maintenance surface: directory prefixes and exact basenames respectively. A missing or non-array value is treated as an empty list.",
+  "_comment": "Configuration consumed by .github/workflows/tests.yaml. The literal values MUST live here and only here. 'prefixes' are the paths that hold token data and logos — note that 'assets/' matches every path under assets/, so keep that directory exclusive to token logos, or narrow the prefix (e.g., 'assets/tokens/') if non-token assets are added. 'maintenancePrefixes' and 'maintenanceFiles' describe the repository-maintenance surface: directory prefixes and exact basenames respectively. A missing or non-array value is treated as an empty list.",
   "prefixes": [
     "src/tokens/",
     "assets/"

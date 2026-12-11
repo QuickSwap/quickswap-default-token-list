@@ -29,80 +29,18 @@ jobs:
             const pr = context.payload.pull_request;
             if (!pr) return;
 
-            // Draft PRs can be legit WIP from maintainers; don't interfere.
-            if (pr.draft) return;
-
-            // Restrict to PRs targeting main; token-paths.json lives there.
+            // Restrict to PRs targeting main.
             // Out-of-tree base PRs are not handled by this policy.
             if (pr.base?.ref !== "main") return;
 
-            // Only target forks.
+            // Every PR opened from a fork is closed, including drafts,
+            // whatever files it changes.
             const isFork = pr.head?.repo?.full_name !== context.repo.owner + "/" + context.repo.repo;
             if (!isFork) return;
 
             const owner = context.repo.owner;
             const repo = context.repo.repo;
             const pull_number = pr.number;
-
-            // Identify whether the PR touches token list data/assets.
-            const files = await github.paginate(github.rest.pulls.listFiles, {
-              owner,
-              repo,
-              pull_number,
-              per_page: 100,
-            });
-
-            // Load prefix list from the BASE ref (single source of truth
-            // shared with tests.yaml).
-            const baseSha = pr.base?.sha;
-            if (!baseSha) {
-              core.setFailed("PR has no base SHA; cannot load token-paths.json");
-              return;
-            }
-            let prefixes;
-            let maintenancePrefixes;
-            let maintenanceFiles;
-            try {
-              const { data: configFile } = await github.rest.repos.getContent({
-                owner,
-                repo,
-                path: ".github/token-paths.json",
-                ref: baseSha,
-              });
-              const configRaw = Buffer.from(configFile.content, "base64").toString("utf8");
-              const config = JSON.parse(configRaw);
-              prefixes = Array.isArray(config.prefixes) ? config.prefixes : [];
-              maintenancePrefixes = Array.isArray(config.maintenancePrefixes)
-                ? config.maintenancePrefixes
-                : [];
-              maintenanceFiles = Array.isArray(config.maintenanceFiles) ? config.maintenanceFiles : [];
-            } catch (err) {
-              core.setFailed(`.github/token-paths.json missing or unreadable on base ref ${baseSha}; refusing to run with no policy`);
-              return;
-            }
-            if (prefixes.length === 0) {
-              core.setFailed("token-paths.json has no prefixes; refusing to run with empty policy");
-              return;
-            }
-
-            // Classify the PR against the configured token paths and
-            // maintenance surface. INTRODUCES is the set of file statuses that
-            // mean the entry is new to the tree.
-            const INTRODUCES = ["added", "renamed", "copied"];
-            const basename = (p) => p.slice(p.lastIndexOf("/") + 1);
-            const isMaintenance = (name) =>
-              maintenancePrefixes.some((p) => name.startsWith(p)) ||
-              maintenanceFiles.includes(basename(name));
-            const touchesTokenList =
-              files.some((f) => prefixes.some((p) => f.filename.startsWith(p))) ||
-              files.some(
-                (f) =>
-                  INTRODUCES.includes(f.status) &&
-                  f.filename.toLowerCase().endsWith(".json") &&
-                  !isMaintenance(f.filename)
-              );
-
-            if (!touchesTokenList) return;
 
             // Avoid double-posting the same comment.
             const comments = await github.paginate(github.rest.issues.listComments, {
