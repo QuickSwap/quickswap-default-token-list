@@ -40,14 +40,6 @@
     "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/PONS.webp"
   },
   {
-    "name": "Wrapped BTC",
-    "address": "0x6bac06600D220Ac5Ac281AD1f504D2Cf0F90F6e6",
-    "symbol": "WBTC",
-    "decimals": 8,
-    "chainId": 4663,
-    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/WBTC.webp"
-  },
-  {
     "name": "NVIDIA",
     "address": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
     "symbol": "NVDA",
