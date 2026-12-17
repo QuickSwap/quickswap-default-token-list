@@ -339,5 +339,13 @@
     "decimals": 18,
     "chainId": 8453,
     "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/THEO.webp"
+  },
+  {
+    "name": "Tracer",
+    "address": "0x059960D9Cd3cEE9d54Ba8A602D6Ed42b5773B73B",
+    "symbol": "TRCR",
+    "decimals": 18,
+    "chainId": 8453,
+    "logoURI": "https://raw.githubusercontent.com/QuickSwap/quickswap-default-token-list/main/assets/TRCR.webp"
   }
 ]
